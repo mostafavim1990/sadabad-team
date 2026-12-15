@@ -1,0 +1,414 @@
+{
+  "project": "پروژه ویلایی ارکیده",
+  "source_file": "orkide.xlsm",
+  "generated_at": "2026-12-15T22:31:50+03:30",
+  "summary": {
+    "project_name": "پروژه ویلایی ارکیده",
+    "area_sqm": 532,
+    "recorded_expense_total": 0,
+    "estimated_total": 0,
+    "remaining_budget": 0,
+    "sold_units": 1,
+    "remaining_participation_area": 532,
+    "sales_total": 0,
+    "current_checks": 0,
+    "passed_checks": 0
+  },
+  "budget_totals": {
+    "actual": 0,
+    "initial_estimate": 0,
+    "updated_estimate": 21400000000,
+    "area_sqm": 1860,
+    "cost_per_sqm": 11505376.344086021,
+    "suggested_sale_per_sqm": 22435483.870967742,
+    "builder_remaining_area": 1302,
+    "other_total": 37180000000
+  },
+  "budget": [
+    {
+      "row": 1,
+      "item": "زمین",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 0,
+      "description": "شامل خرید زمین و هزینه های مرتبط به آن"
+    },
+    {
+      "row": 2,
+      "item": "املاک",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 200000000,
+      "description": "شامل پرداخت هرگونه هزینه و کمیسیون در دفاتر املاک"
+    },
+    {
+      "row": 3,
+      "item": "پروانه",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 500000000,
+      "description": "شامل هزینه صدور پروانه، مهندسی، شهرداری، آزمایش خاک و تمدید مهندس"
+    },
+    {
+      "row": 4,
+      "item": "میلگرد",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 3000000000,
+      "description": "شامل خرید میلگرد، سنجاقی، خاموت و سیم مفتول 130 تن"
+    },
+    {
+      "row": 5,
+      "item": "پی",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 120000000,
+      "description": "شامل هزینه خاک برداری، بنایی، مگر و در کل آماده سازی پی"
+    },
+    {
+      "row": 6,
+      "item": "بتن",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 1000000000,
+      "description": "هزینه های مربوط به خرید بتن و آماده انعام راننده ها -تحمین 170  مترمکعب"
+    },
+    {
+      "row": 7,
+      "item": "پمپ",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 50000000,
+      "description": "هزینه ی پمپ بتن، غذا و انعام افراد همراه پمپ"
+    },
+    {
+      "row": 8,
+      "item": "تیرچه",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 250000000,
+      "description": "خرید و کرایه و جک برای بلند کردن تیرچه"
+    },
+    {
+      "row": 9,
+      "item": "یونولیت",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 140000000,
+      "description": "خرید و کرایه حمل یونولیت"
+    },
+    {
+      "row": 10,
+      "item": "آرماتوربندی",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 350000000,
+      "description": "دستمزد و تمام مسائل مربوط به آرماتوربندها - هر سقف 300 میلیون - ستون هر سقف 175 میلیون - پی 200 م"
+    },
+    {
+      "row": 11,
+      "item": "متفرقه",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 700000000,
+      "description": "شامل حمل و نقل، خرید ابزار، داربست، نگهبان ، دوربین و هزینه های خارج از لیست"
+    },
+    {
+      "row": 12,
+      "item": "بنایی",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 200000000,
+      "description": "شامل آجرچینی و آستر و هزینه های کارگر روی بالابر برای بنایی"
+    },
+    {
+      "row": 13,
+      "item": "برقکار",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 70000000,
+      "description": "شامل دستمزد برقکاری (واحدی 30 میلیون تومن)"
+    },
+    {
+      "row": 14,
+      "item": "گازکشی",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 150000000,
+      "description": "شامل دستمزد گازکشی (معمولا خرید لوازم مورد نیاز با استاد کار است) و آتش نشانی"
+    },
+    {
+      "row": 15,
+      "item": "لوله کشی آب و فاضلاب",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 50000000,
+      "description": "دستمزد لوله کشی آب و فاضلاب +  (هر واحدی 25-20 دستمزد)"
+    },
+    {
+      "row": 16,
+      "item": "انشعابات",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 250000000,
+      "description": "خرید انشعاب آب، برق و گاز و مسائل مربوطه"
+    },
+    {
+      "row": 17,
+      "item": "گچ",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 40000000,
+      "description": "خرید گچ و کرایه حمل تا پروژه و در صورت نیاز بالا کشیدن توسط کارگر- هرواحد 110 کیسه- قیمت 150،000"
+    },
+    {
+      "row": 18,
+      "item": "گچ کار",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 60000000,
+      "description": "دستمزد استادکار گچ کاری  - متری 200،000"
+    },
+    {
+      "row": 19,
+      "item": "کناف",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 120000000,
+      "description": "متری 1،700،000 با نصب"
+    },
+    {
+      "row": 20,
+      "item": "پنجره UPVC",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 500000000,
+      "description": "خرید و نصب و حمل در و پنجره های UPVC و هزینه های مرتبط"
+    },
+    {
+      "row": 21,
+      "item": "ایزوگام",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 300000000,
+      "description": "شامل خرید و نصب و حمل ایزوگام و هزینه های مرتبط -با  نصب متری 500 هزار تومن"
+    },
+    {
+      "row": 22,
+      "item": "در داخلی",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 1500000000,
+      "description": "خرید، نصب و حمل درهای داخلی واحد ها (80 در)- اقتصادی"
+    },
+    {
+      "row": 23,
+      "item": "کاشی و سرامیک",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 3600000000,
+      "description": "خرید و حمل و بالا کشیدن کاشی و سرامیک"
+    },
+    {
+      "row": 24,
+      "item": "کاشیکار",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 1200000000,
+      "description": "دستمزد و هرگونه هزینه مرتبط با کار کاشی کار کارها (کرایه، بالابر و ...)"
+    },
+    {
+      "row": 25,
+      "item": "سنگ",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 300000000,
+      "description": "خرید و کرایه حمل سنگ و هزینه های مربوط به سنگ (نما، پله و ...) و چسب سنگ"
+    },
+    {
+      "row": 26,
+      "item": "سنگ کار",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 300000000,
+      "description": "دستمزد و هرگونه هزینه مرتبط با کار سنگ کارها"
+    },
+    {
+      "row": 27,
+      "item": "جوشکاری",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 500000000,
+      "description": "دستمزد و خرید لوازم برای جوشکار و هرگونه هزینه مرتبط با جوشکاری"
+    },
+    {
+      "row": 28,
+      "item": "چاه",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 300000000,
+      "description": "دستمزد و هزینه های مربوط به چاه"
+    },
+    {
+      "row": 29,
+      "item": "آهن",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 300000000,
+      "description": "خرید والپست، قوطی، نرده، نبشی و هرگونه آهن آلات + حلب سقف + ناودانی + در انباری"
+    },
+    {
+      "row": 30,
+      "item": "ماسه",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 1200000000,
+      "description": "خرید و کرایه حمل ماسه به پروژه  (حدودا 40 سرویس)"
+    },
+    {
+      "row": 31,
+      "item": "آجر",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 200000000,
+      "description": "خرید و کرایه حمل آجر به پروژه (30000 عدد)"
+    },
+    {
+      "row": 32,
+      "item": "سیمان",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 50000000,
+      "description": "خرید و کرایه حمل سیمان به پروژه (شامل فوم بتن، آجرچینی، کاشی و سنگ کاری و آستر) - واحدی 165 پاکت"
+    },
+    {
+      "row": 33,
+      "item": "وجه الالتزام",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 3000000000,
+      "description": "پرداخت هرگونه وجه اضافه بخاطر تامین وجه ضروری"
+    },
+    {
+      "row": 34,
+      "item": "آسانسور",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 0,
+      "description": "خرید و نصب و شاسی کشی و تمام مسائل مربوط به آسانسور"
+    },
+    {
+      "row": 35,
+      "item": "تخلف",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 100000000,
+      "description": "شامل ماده 100 و هرگونه پرداخت هزینه بابت تخلف - سهم صاحب زمین"
+    },
+    {
+      "row": 36,
+      "item": "کف سازی",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 100000000,
+      "description": "شامل دستمزد و کارگر بالاکشیدن، کرایه و تمام مسائل مربوط به کف سازی (واحدی 50م)"
+    },
+    {
+      "row": 37,
+      "item": "لوازم برق",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 200000000,
+      "description": "شامل کلید و پریز، سیم، لامپ، فیوز، خرطومی و نور پردازی نما و راه پله و ...."
+    },
+    {
+      "row": 38,
+      "item": "دستگیره هوشمند",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 50000000,
+      "description": "خرید و نصب دستگیره هوشمند برای در ورودی واحد ها"
+    },
+    {
+      "row": 39,
+      "item": "نور خطی",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 80000000,
+      "description": "خرید و نصب لوازم نور خطی (حدود 22% هر واحد)"
+    },
+    {
+      "row": 40,
+      "item": "اعلان حریق",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 0,
+      "description": "خرید و نصب تجهزیات اعلان حریق (برای 4 واحد)"
+    },
+    {
+      "row": 41,
+      "item": "کرکره",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 100000000,
+      "description": "شامل خرید 1 کرکره + نصب (یا در جکی)"
+    },
+    {
+      "row": 42,
+      "item": "لوله کشی کولر",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 20000000,
+      "description": "خرید لوازم و نصب (هر واحد حدودا 10 متر) متری 2،300،000"
+    },
+    {
+      "row": 43,
+      "item": "در ضد سرقت",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 50000000,
+      "description": "شامل خرید و نصب 4 واحد در"
+    },
+    {
+      "row": 44,
+      "item": "لوازم لوله کشی",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 200000000,
+      "description": "شامل خرید لوله و اتصالات فاضلاب، آب و پکیج، چسب، تفلون و تمام لوازم مربوطه ( + پارکینگ )"
+    },
+    {
+      "row": 45,
+      "item": "در ضد حریق",
+      "actual": 0,
+      "initial_estimate": null,
+      "updated_estimate": 0,
+      "description": "شامل در ضد حریق راه پله و هزینه های مربوطه - 5 در"
+    }
+  ],
+  "expenses": [],
+  "buyer": {
+    "buyer_label": "خریدار:  خانم **** - پروژه فرهنگیان",
+    "deal_date": null,
+    "unit": "طبقه اول",
+    "area": null,
+    "contract_type": "پیش خرید",
+    "total_price": 0,
+    "price_per_sqm": null,
+    "name": null,
+    "payments": [],
+    "paid_total": 0,
+    "remaining": 0
+  },
+  "data_quality": {
+    "expense_rows_found": 0,
+    "budget_items_found": 45,
+    "buyer_payment_rows_found": 0,
+    "notes": [
+      "در نسخه فعلی اکسل، ردیف هزینه‌ای با دسته‌بندی یا شرح ثبت‌شده پیدا نشد؛ بنابراین جمع هزینه‌های ثبت‌شده فعلاً صفر/ناموجود است.",
+      "اطلاعات قرارداد و پرداخت خریدار در شیت دوم هنوز تکمیل نشده است.",
+      "مغایرت متراژ: شیت اول 532 مترمربع و شیت برآورد 1,860 مترمربع را نشان می‌دهد؛ پیش از تحلیل هزینه هر متر، مبنای متراژ را بررسی کنید.",
+      "برای به‌روزرسانی مقادیر فرمولی، فایل را در Excel باز کنید، محاسبه کامل (Ctrl+Alt+F9) انجام دهید و ذخیره کنید؛ سپس extract_data.py را دوباره اجرا کنید."
+    ]
+  }
+}
