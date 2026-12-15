@@ -1,13 +1,13 @@
 {
   "project": "پروژه ویلایی ارکیده",
   "source_file": "orkide.xlsm",
-  "generated_at": "2026-12-15T22:31:50+03:30",
+  "generated_at": "2026-12-15T22:36:09+03:30",
   "summary": {
     "project_name": "پروژه ویلایی ارکیده",
     "area_sqm": 532,
-    "recorded_expense_total": 0,
+    "recorded_expense_total": 4400000000,
     "estimated_total": 0,
-    "remaining_budget": 0,
+    "remaining_budget": -4400000000,
     "sold_units": 1,
     "remaining_participation_area": 532,
     "sales_total": 0,
@@ -15,7 +15,7 @@
     "passed_checks": 0
   },
   "budget_totals": {
-    "actual": 0,
+    "actual": 4400000000,
     "initial_estimate": 0,
     "updated_estimate": 21400000000,
     "area_sqm": 1860,
@@ -28,7 +28,7 @@
     {
       "row": 1,
       "item": "زمین",
-      "actual": 0,
+      "actual": 4400000000,
       "initial_estimate": null,
       "updated_estimate": 0,
       "description": "شامل خرید زمین و هزینه های مرتبط به آن"
@@ -386,7 +386,30 @@
       "description": "شامل در ضد حریق راه پله و هزینه های مربوطه - 5 در"
     }
   ],
-  "expenses": [],
+  "expenses": [
+    {
+      "row": 1,
+      "category": "املاک",
+      "item": "خرید زمین",
+      "description": "املاک حبیب اژدری - معامله از طریق معاوضه واحد یک پروژه بشارتی",
+      "payment_type": null,
+      "payment_date": "1405-09-24",
+      "payer": null,
+      "amount": null,
+      "note": null
+    },
+    {
+      "row": 1,
+      "category": "زمین",
+      "item": "خرید زمین",
+      "description": "خرید زمین از طریق معاوضه با واحد یم پروژه ی بشارتی",
+      "payment_type": "نقدی",
+      "payment_date": "1405-09-24",
+      "payer": "حساب شرکت",
+      "amount": 4400000000,
+      "note": null
+    }
+  ],
   "buyer": {
     "buyer_label": "خریدار:  خانم **** - پروژه فرهنگیان",
     "deal_date": null,
@@ -401,11 +424,10 @@
     "remaining": 0
   },
   "data_quality": {
-    "expense_rows_found": 0,
+    "expense_rows_found": 2,
     "budget_items_found": 45,
     "buyer_payment_rows_found": 0,
     "notes": [
-      "در نسخه فعلی اکسل، ردیف هزینه‌ای با دسته‌بندی یا شرح ثبت‌شده پیدا نشد؛ بنابراین جمع هزینه‌های ثبت‌شده فعلاً صفر/ناموجود است.",
       "اطلاعات قرارداد و پرداخت خریدار در شیت دوم هنوز تکمیل نشده است.",
       "مغایرت متراژ: شیت اول 532 مترمربع و شیت برآورد 1,860 مترمربع را نشان می‌دهد؛ پیش از تحلیل هزینه هر متر، مبنای متراژ را بررسی کنید.",
       "برای به‌روزرسانی مقادیر فرمولی، فایل را در Excel باز کنید، محاسبه کامل (Ctrl+Alt+F9) انجام دهید و ذخیره کنید؛ سپس extract_data.py را دوباره اجرا کنید."
