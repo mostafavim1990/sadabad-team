@@ -34,9 +34,12 @@ ALIASES = {"آرماتور": "آرماتوربندی", "لوله کشی": "لو�
            "در": "در داخلی", "کاشی سرامیک": "کاشی و سرامیک", "سنگکار": "سنگ کار",
            "گچکار": "گچ کار", "نزول": "وجه الالتزام"}
 
-def find_labeled(ws, label, label_col=10, value_col=11, max_row=60):
+def find_labeled(ws, labels, label_col=10, value_col=11, max_row=60):
+    if isinstance(labels, str):
+        labels = [labels]
+    wanted = {norm(l) for l in labels}
     for r in range(1, max_row + 1):
-        if norm(ws.cell(r, label_col).value) == norm(label):
+        if norm(ws.cell(r, label_col).value) in wanted:
             return ws.cell(r, value_col).value
     return None
 
@@ -66,8 +69,8 @@ def main():
             if b: by_cat[norm(b)] = by_cat.get(norm(b), 0) + num(h)
 
     spent = num(find_labeled(first, "جمع کل")) or sum(num(x[3]) for x in rows)
-    total = num(find_labeled(first, "هزینه تخمین کل"))
-    remaining = find_labeled(first, "مانده هزینه")
+    total = num(find_labeled(first, ["هزینه تخمین کل", "تخمین هزینه کل"]))
+remaining = find_labeled(first, ["مانده هزینه", "باقیمانده هزینه"])
     remaining = num(remaining) if remaining is not None else total - spent
     meters = num(find_labeled(first, "متراژ کل"))
     per_m = num(find_labeled(first, "هزینه ساخت به ازای هر متر مربع"))
