@@ -70,7 +70,7 @@ def main():
 
     spent = num(find_labeled(first, "جمع کل")) or sum(num(x[3]) for x in rows)
     total = num(find_labeled(first, ["هزینه تخمین کل", "تخمین هزینه کل"]))
-remaining = find_labeled(first, ["مانده هزینه", "باقیمانده هزینه"])
+    remaining = find_labeled(first, ["مانده هزینه", "باقیمانده هزینه"])
     remaining = num(remaining) if remaining is not None else total - spent
     meters = num(find_labeled(first, "متراژ کل"))
     per_m = num(find_labeled(first, "هزینه ساخت به ازای هر متر مربع"))
